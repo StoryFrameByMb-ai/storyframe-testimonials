@@ -1,1 +1,257 @@
-*{box-sizing:border-box}html,body{margin:0;padding:0;width:100%;min-height:100%}body{background:transparent;color:#fff;font-family:Arial,Helvetica,sans-serif}.testimonials{position:relative;width:100%;max-width:1200px;min-height:320px;margin:0 auto;padding:42px 90px 38px;text-align:center;overflow:hidden}.eyebrow{font-size:12px;letter-spacing:4px;opacity:.78;margin-bottom:14px}.stars{font-size:18px;letter-spacing:5px;margin-bottom:24px}.review{max-width:900px;margin:0 auto;opacity:1;transition:opacity .22s ease,transform .22s ease}.review.fade{opacity:0;transform:translateY(5px)}.quote{margin:0 auto;font-size:21px;line-height:1.52;font-weight:400}.author{display:flex;align-items:center;justify-content:center;gap:13px;margin-top:25px}.avatar{width:54px;height:54px;border-radius:50%;object-fit:cover;border:2px solid rgba(255,255,255,.8)}.name{text-align:left;font-size:16px;font-weight:600}.service{text-align:left;margin-top:4px;font-size:12px;opacity:.65}.facebook{display:inline-block;margin-top:19px;color:#fff;font-size:12px;text-decoration:none;opacity:.8;border-bottom:1px solid rgba(255,255,255,.35);padding-bottom:3px;transition:opacity .2s ease}.facebook:hover{opacity:1}.arrow{position:absolute;top:57%;transform:translateY(-50%);width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;font-size:29px;line-height:34px;cursor:pointer}.arrow:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.7)}.arrow-left{left:22px}.arrow-right{right:22px}@media(max-width:700px){.testimonials{min-height:350px;padding:34px 55px 35px}.eyebrow{font-size:10px;letter-spacing:3px}.stars{font-size:16px;margin-bottom:19px}.quote{font-size:18px;line-height:1.5}.arrow{width:34px;height:34px;font-size:25px}.arrow-left{left:8px}.arrow-right{right:8px}.avatar{width:48px;height:48px}}
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    background: #061633;
+    color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.testimonials {
+    position: relative;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 35px 90px 30px;
+    text-align: center;
+    overflow: hidden;
+}
+
+/* TITLU */
+
+.eyebrow {
+    font-size: 12px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    opacity: 0.75;
+    margin-bottom: 14px;
+}
+
+/* STELE */
+
+.stars {
+    font-size: 18px;
+    letter-spacing: 4px;
+    margin-bottom: 24px;
+}
+
+/* RECENZIE */
+
+.review {
+    max-width: 900px;
+    margin: 0 auto;
+    opacity: 1;
+    transform: translateY(0);
+
+    transition:
+        opacity 0.3s ease,
+        transform 0.3s ease;
+}
+
+.review.fade {
+    opacity: 0;
+    transform: translateY(8px);
+}
+
+.quote {
+    max-width: 850px;
+    margin: 0 auto;
+
+    font-size: 21px;
+    line-height: 1.55;
+    font-weight: 400;
+}
+
+/* CLIENT */
+
+.author {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 14px;
+    margin-top: 26px;
+}
+
+.avatar {
+    width: 56px;
+    height: 56px;
+
+    border-radius: 50%;
+    object-fit: cover;
+
+    border: 2px solid rgba(255, 255, 255, 0.8);
+
+    flex-shrink: 0;
+}
+
+.author-info {
+    text-align: left;
+}
+
+.name {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.service {
+    margin-top: 4px;
+
+    font-size: 12px;
+    opacity: 0.6;
+}
+
+/* FACEBOOK */
+
+.facebook {
+    display: inline-block;
+
+    margin-top: 20px;
+
+    color: #ffffff;
+
+    font-size: 12px;
+    text-decoration: none;
+
+    opacity: 0.75;
+
+    border-bottom:
+        1px solid
+        rgba(255, 255, 255, 0.35);
+
+    padding-bottom: 4px;
+
+    transition:
+        opacity 0.2s ease;
+}
+
+.facebook:hover {
+    opacity: 1;
+}
+
+/* BUTOANE */
+
+.arrow {
+    position: absolute;
+
+    top: 58%;
+
+    transform: translateY(-50%);
+
+    width: 42px;
+    height: 42px;
+
+    border-radius: 50%;
+
+    border:
+        1px solid
+        rgba(255, 255, 255, 0.35);
+
+    background: transparent;
+
+    color: #ffffff;
+
+    font-size: 30px;
+    line-height: 35px;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        border-color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.arrow:hover {
+    background: rgba(255, 255, 255, 0.1);
+
+    border-color:
+        rgba(255, 255, 255, 0.7);
+
+    transform:
+        translateY(-50%)
+        scale(1.05);
+}
+
+.arrow-left {
+    left: 20px;
+}
+
+.arrow-right {
+    right: 20px;
+}
+
+/* TELEFON */
+
+@media (max-width: 700px) {
+
+    .testimonials {
+        padding:
+            35px
+            52px
+            35px;
+    }
+
+    .eyebrow {
+        font-size: 10px;
+        letter-spacing: 3px;
+    }
+
+    .stars {
+        font-size: 16px;
+        letter-spacing: 3px;
+
+        margin-bottom: 20px;
+    }
+
+    .quote {
+        font-size: 18px;
+        line-height: 1.5;
+    }
+
+    .avatar {
+        width: 50px;
+        height: 50px;
+    }
+
+    .name {
+        font-size: 15px;
+    }
+
+    .service {
+        font-size: 11px;
+    }
+
+    .arrow {
+        width: 34px;
+        height: 34px;
+
+        font-size: 25px;
+        line-height: 27px;
+    }
+
+    .arrow-left {
+        left: 7px;
+    }
+
+    .arrow-right {
+        right: 7px;
+    }
+}.avatar {
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center;
+    border: 2px solid rgba(255, 255, 255, 0.8);
+    flex-shrink: 0;
+}

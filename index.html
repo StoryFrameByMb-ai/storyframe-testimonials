@@ -1,34 +1,73 @@
 <!DOCTYPE html>
 <html lang="ro">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>StoryFrame — Testimoniale</title>
-<link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Testimoniale | StoryFrame by M&B</title>
+
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-<main class="testimonials">
-  <div class="eyebrow">CE SPUN CLIENȚII NOȘTRI</div>
-  <div class="stars">★★★★★</div>
 
-  <button class="arrow arrow-left" id="prev" aria-label="Recenzia anterioară">‹</button>
+    <main>
 
-  <section class="review" id="review">
-    <p class="quote" id="quote"></p>
-    <div class="author">
-      <img class="avatar" id="avatar" src="" alt="">
-      <div>
-        <div class="name" id="name"></div>
-        <div class="service" id="service"></div>
-      </div>
-    </div>
-    <a class="facebook" id="facebook" href="#" target="_blank" rel="noopener noreferrer">
-      Vezi recenzia originală pe Facebook →
-    </a>
-  </section>
+        <section class="testimonials">
 
-  <button class="arrow arrow-right" id="next" aria-label="Recenzia următoare">›</button>
-</main>
-<script src="script.js"></script>
+            <div class="eyebrow">
+                CE SPUN CLIENȚII NOȘTRI
+            </div>
+
+            <div class="stars">
+                ★ ★ ★ ★ ★
+            </div>
+
+            <button class="arrow arrow-left" id="prev" aria-label="Recenzia anterioară">
+                ‹
+            </button>
+
+            <div class="review">
+
+                <p class="quote" id="quote"></p>
+
+                <div class="author">
+
+                    <img
+                        class="avatar"
+                        id="avatar"
+                        src=""
+                        alt="Client StoryFrame"
+                    >
+
+                    <div class="author-info">
+                        <div class="name" id="name"></div>
+                        <div class="service" id="service"></div>
+                    </div>
+
+                </div>
+
+                <a
+                    class="facebook"
+                    id="facebook"
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    Vezi recenzia originală pe Facebook →
+                </a>
+
+            </div>
+
+            <button class="arrow arrow-right" id="next" aria-label="Recenzia următoare">
+                ›
+            </button>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
 </body>
 </html>
